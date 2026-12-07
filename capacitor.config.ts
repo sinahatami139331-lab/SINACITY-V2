@@ -1,7 +1,0 @@
-node_modules/
-dist/
-.env
-.DS_Store
-android/.gradle/
-android/app/build/
-android/local.properties
